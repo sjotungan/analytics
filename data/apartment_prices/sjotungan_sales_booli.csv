@@ -1,4 +1,13 @@
 ﻿sold_date,address,street_number,rooms,living_area_m2,final_price_kr,asking_price_kr,kr_per_m2,monthly_fee_kr,price_change_pct,broker_agency,listing_id,booli_url,apartment_number
+2026-11-27,Myggdalsvägen 98,98,3,90.0,2395000,,26611,,,Erik Olsson,6183256,https://www.booli.se/annons/6183256,
+2026-11-25,Myggdalsvägen 102,102,3,87.0,1800000,,20690,,,Fastighetsbyrån,6300109,https://www.booli.se/bostad/677878,Lgh 1001
+2026-11-10,Myggdalsvägen 50,50,4,90.0,2310000,,25667,,,HusmanHagberg,6289847,https://www.booli.se/bostad/678102,Lgh 1501
+2026-10-20,Myggdalsvägen 8,8,2,74.0,2000000,,27027,,,HusmanHagberg,6305181,https://www.booli.se/bostad/677851,Lgh 1303
+2026-10-20,Myggdalsvägen 10,10,2,49.5,2000000,,40404,,,Erik Olsson,6272883,https://www.booli.se/bostad/677753,Lgh 1502
+2026-10-14,Myggdalsvägen 98,98,4,90.0,2170000,,24111,,,Fastighetsbyrån,6064493,https://www.booli.se/annons/6064493,
+2026-10-12,Myggdalsvägen 122,122,3,88.5,1700000,,19209,,,Svensk Fastighetsförmedling,6216770,https://www.booli.se/annons/6216770,
+2026-10-05,Myggdalsvägen 62,62,3,90.0,1950000,,21667,,,HusmanHagberg,6204832,https://www.booli.se/bostad/678128,Lgh 1401
+2026-10-04,Myggdalsvägen 68,68,4,88.5,2200000,,24859,,,Svenska Mäklarhuset,6253477,https://www.booli.se/annons/6253477,
 2026-09-14,Myggdalsvägen 10,10,2,49.5,1860000,,37576,,,Svenska Mäklarhuset,6253418,https://www.booli.se/bostad/677747,Lgh 1302
 2026-09-10,Myggdalsvägen 70,70,4,94.0,2100000,,22340,,,Svenska Mäklarhuset,6178855,https://www.booli.se/bostad/677668,Lgh 1201
 2026-09-07,Myggdalsvägen 112,112,4,94.0,1900000,,20213,,,Erik Olsson,6224429,https://www.booli.se/bostad/677518,Lgh 1102
@@ -162,7 +171,6 @@
 2020-12-11,Myggdalsvägen 48,48,1.5,45.0,2000000,,44444,,,Fastighetsbyrån,4060843,https://www.booli.se/bostad/678079,Lgh 1002
 2020-11-30,Myggdalsvägen 68,68,4,88.5,2500000,,28249,,,SkandiaMäklarna,3985547,https://www.booli.se/bostad/677661,Lgh 1102
 2020-11-30,Myggdalsvägen 98,98,4,92.0,2400000,,26087,,,HusmanHagberg,3057739,https://www.booli.se/bostad/678029,Lgh 1502
-2020-11-26,Myggdalsvägen 36,36,2,77.5,1995000,,25742,,,Svensk Fastighetsförmedling,4003344,https://www.booli.se/bostad/677602,Lgh 1001
 2020-11-12,Myggdalsvägen 20,20,3,90.0,2560000,,28444,,,Bjurfors,4021903,https://www.booli.se/bostad/677823,Lgh 1601
 2020-10-29,Myggdalsvägen 92,92,4,90.0,2385000,,26500,,,HusmanHagberg,4000634,https://www.booli.se/annons/4000634,
 2020-10-26,Myggdalsvägen 10,10,2,49.5,1795000,,36263,,,Fastighetsbyrån,3962670,https://www.booli.se/annons/3962670,
@@ -216,7 +224,6 @@
 2019-06-05,Myggdalsvägen 26,26,4,88.5,2800000,,31638,,,SkandiaMäklarna,3094603,https://www.booli.se/annons/3094603,
 2019-06-05,Myggdalsvägen 100,100,2,74.0,2400000,,32432,,,Svensk Fastighetsförmedling,3447407,https://www.booli.se/annons/3447407,
 2019-06-03,Myggdalsvägen 66,66,3,88.5,2450000,,27684,,,Svensk Fastighetsförmedling,3443106,https://www.booli.se/annons/3443106,
-2019-05-22,Myggdalsvägen 36,36,4,89.0,2600000,,29213,,,SkandiaMäklarna,3260441,https://www.booli.se/bostad/677604,Lgh 1101
 2019-05-15,Myggdalsvägen 12,12,4,90.0,2975000,,33056,,,SkandiaMäklarna,3434223,https://www.booli.se/annons/3434223,
 2019-05-15,Myggdalsvägen 74,74,3,82.5,2020000,,24485,,,Fastighetsbyrån,3434684,https://www.booli.se/bostad/677738,Lgh 1001
 2019-05-11,Myggdalsvägen 86,86,3,88.5,2250000,,25424,,,HusmanHagberg,3430155,https://www.booli.se/bostad/677725,Lgh 1101
@@ -256,13 +263,11 @@
 2018-03-16,Myggdalsvägen 6,6,2,74.0,2395000,,32365,,,Svensk Fastighetsförmedling,3091148,https://www.booli.se/annons/3091148,
 2018-02-15,Myggdalsvägen 98,98,3,90.0,2675000,,29722,,,SkandiaMäklarna,3079863,https://www.booli.se/annons/3079863,
 2018-02-14,Myggdalsvägen 110,110,2,74.0,2295000,,31014,,,Svensk Fastighetsförmedling,3063690,https://www.booli.se/bostad/677959,Lgh 1501
-2018-01-16,Myggdalsvägen 36,36,2,79.5,2295000,,28868,,,HusmanHagberg,2361735,https://www.booli.se/bostad/677603,Lgh 1002
 2017-10-24,Myggdalsvägen 68,68,4,88.5,2550000,,28814,,,Svensk Fastighetsförmedling,3018829,https://www.booli.se/annons/3018829,
 2017-10-17,Myggdalsvägen 100,100,2,74.0,2395000,,32365,,,SkandiaMäklarna,2392789,https://www.booli.se/annons/2392789,
 2017-09-29,Myggdalsvägen 90,90,4,90.0,2900000,,32222,,,Svensk Fastighetsförmedling,2403770,https://www.booli.se/annons/2403770,
 2017-09-27,Myggdalsvägen 44,44,3,77.5,2700000,,34839,,,SkandiaMäklarna,2400257,https://www.booli.se/annons/2400257,Lgh 1001
 2017-09-20,Myggdalsvägen 82,82,4,94.5,2850000,,30159,,,Fastighetsbyrån,2406496,https://www.booli.se/annons/2406496,
-2017-09-19,Myggdalsvägen 36,36,4,88.5,2395000,,27062,,,HusmanHagberg,2285787,https://www.booli.se/annons/2285787,
 2017-08-24,Myggdalsvägen 26,26,3,88.5,2500000,,28249,,,Mäklarringen,2380422,https://www.booli.se/bostad/677573,Lgh 1302
 2017-08-24,Myggdalsvägen 16,16,3,92.0,2860000,,31087,,,Svensk Fastighetsförmedling,2379449,https://www.booli.se/annons/2379449,
 2017-08-02,Myggdalsvägen 50,50,3,90.0,3000000,,33333,,,Svensk Fastighetsförmedling,2370792,https://www.booli.se/annons/2370792,
@@ -272,7 +277,6 @@
 2017-05-31,Myggdalsvägen 64,64,4,90.0,2800000,,31111,,,Fastighetsbyrån,2329471,https://www.booli.se/annons/2329471,
 2017-05-11,Myggdalsvägen 60,60,4,90.0,2900000,,32222,,,Eget Hem,2291006,https://www.booli.se/annons/2291006,
 2017-05-04,Myggdalsvägen 84,84,4,94.5,2525000,,26720,,,HusmanHagberg,2292138,https://www.booli.se/bostad/677721,Lgh 1301
-2017-04-28,Myggdalsvägen 36,36,4,88.5,2625000,,29661,,,Fastighetsbyrån,2303226,https://www.booli.se/annons/2303226,
 2017-04-07,Myggdalsvägen 8,8,2,74.0,2525000,,34122,,,Eget Hem,2264016,https://www.booli.se/annons/2264016,
 2017-03-30,Myggdalsvägen 116,116,2,77.5,2450000,,31613,,,HusmanHagberg,2282008,https://www.booli.se/annons/2282008,
 2017-03-30,Myggdalsvägen 18,18,4,92.0,2760000,,30000,,,Fastighetsbyrån,2274801,https://www.booli.se/bostad/677806,Lgh 1402

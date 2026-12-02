@@ -2,6 +2,399 @@
   "data": {
     "sold": [
       {
+        "id": "6183256",
+        "booliId": "6183256",
+        "url": "/annons/6183256",
+        "soldPrice": {
+          "formatted": "2 395 000 kr",
+          "raw": 2395000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 26611,
+          "formatted": "26 600 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "90 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "3 rum",
+          "raw": 3,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-11-27",
+        "agency": {
+          "id": "10",
+          "name": "Erik Olsson",
+          "__typename": "Agency"
+        },
+        "latitude": 59.241512,
+        "longitude": 18.237442,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 98",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": null,
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6300109",
+        "booliId": "6300109",
+        "url": "/bostad/677878",
+        "soldPrice": {
+          "formatted": "1 800 000 kr",
+          "raw": 1800000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 20690,
+          "formatted": "20 700 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "87 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "3 rum",
+          "raw": 3,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-11-25",
+        "agency": {
+          "id": "12",
+          "name": "Fastighetsbyrån",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24123667,
+        "longitude": 18.23704158,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 102",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": {
+          "formatted": "Lgh 1001",
+          "__typename": "FormattedValue"
+        },
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6289847",
+        "booliId": "6289847",
+        "url": "/bostad/678102",
+        "soldPrice": {
+          "formatted": "2 310 000 kr",
+          "raw": 2310000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 25667,
+          "formatted": "25 700 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "90 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "4 rum",
+          "raw": 4,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-11-10",
+        "agency": {
+          "id": "16",
+          "name": "HusmanHagberg",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24255181,
+        "longitude": 18.23477789,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 50",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": {
+          "formatted": "Lgh 1501",
+          "__typename": "FormattedValue"
+        },
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6305181",
+        "booliId": "6305181",
+        "url": "/bostad/677851",
+        "soldPrice": {
+          "formatted": "2 000 000 kr",
+          "raw": 2000000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 27027,
+          "formatted": "27 000 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "74 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "2 rum",
+          "raw": 2,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-20",
+        "agency": {
+          "id": "16",
+          "name": "HusmanHagberg",
+          "__typename": "Agency"
+        },
+        "latitude": 59.243294,
+        "longitude": 18.23196,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 8",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": {
+          "formatted": "Lgh 1303",
+          "__typename": "FormattedValue"
+        },
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6272883",
+        "booliId": "6272883",
+        "url": "/bostad/677753",
+        "soldPrice": {
+          "formatted": "2 000 000 kr",
+          "raw": 2000000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 40404,
+          "formatted": "40 400 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "49,5 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "2 rum",
+          "raw": 2,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-20",
+        "agency": {
+          "id": "10",
+          "name": "Erik Olsson",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24342071,
+        "longitude": 18.23215771,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 10",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": {
+          "formatted": "Lgh 1502",
+          "__typename": "FormattedValue"
+        },
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6064493",
+        "booliId": "6064493",
+        "url": "/annons/6064493",
+        "soldPrice": {
+          "formatted": "2 170 000 kr",
+          "raw": 2170000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 24111,
+          "formatted": "24 100 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "90 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "4 rum",
+          "raw": 4,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-14",
+        "agency": {
+          "id": "12",
+          "name": "Fastighetsbyrån",
+          "__typename": "Agency"
+        },
+        "latitude": 59.241512,
+        "longitude": 18.237442,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 98",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": null,
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6216770",
+        "booliId": "6216770",
+        "url": "/annons/6216770",
+        "soldPrice": {
+          "formatted": "1 700 000 kr",
+          "raw": 1700000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 19209,
+          "formatted": "19 200 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "88,5 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "3 rum",
+          "raw": 3,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-12",
+        "agency": {
+          "id": "34",
+          "name": "Svensk Fastighetsförmedling",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24131584,
+        "longitude": 18.23527546,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 122",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": null,
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6204832",
+        "booliId": "6204832",
+        "url": "/bostad/678128",
+        "soldPrice": {
+          "formatted": "1 950 000 kr",
+          "raw": 1950000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 21667,
+          "formatted": "21 700 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "90 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "3 rum",
+          "raw": 3,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-05",
+        "agency": {
+          "id": "16",
+          "name": "HusmanHagberg",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24226748,
+        "longitude": 18.23546632,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 62",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": {
+          "formatted": "Lgh 1401",
+          "__typename": "FormattedValue"
+        },
+        "__typename": "SoldProperty"
+      },
+      {
+        "id": "6253477",
+        "booliId": "6253477",
+        "url": "/annons/6253477",
+        "soldPrice": {
+          "formatted": "2 200 000 kr",
+          "raw": 2200000,
+          "__typename": "FormattedValue"
+        },
+        "soldSqmPrice": {
+          "raw": 24859,
+          "formatted": "24 900 kr/m²",
+          "__typename": "FormattedValue"
+        },
+        "objectType": "Lägenhet",
+        "livingArea": {
+          "formatted": "88,5 m²",
+          "__typename": "FormattedValue"
+        },
+        "rooms": {
+          "formatted": "4 rum",
+          "raw": 4,
+          "__typename": "FormattedValue"
+        },
+        "soldDate": "2026-10-04",
+        "agency": {
+          "id": "28",
+          "name": "Svenska Mäklarhuset",
+          "__typename": "Agency"
+        },
+        "latitude": 59.24185323,
+        "longitude": 18.23521606,
+        "location": {
+          "address": {
+            "streetAddress": "Myggdalsvägen 68",
+            "__typename": "Address"
+          },
+          "__typename": "Location"
+        },
+        "apartmentNumber": null,
+        "__typename": "SoldProperty"
+      },
+      {
         "id": "6253418",
         "booliId": "6253418",
         "url": "/bostad/677747",
@@ -76,8 +469,8 @@
           "name": "Svenska Mäklarhuset",
           "__typename": "Agency"
         },
-        "latitude": 59.242078,
-        "longitude": 18.235996,
+        "latitude": 59.24200271,
+        "longitude": 18.23583096,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 70",
@@ -475,8 +868,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.242538,
-        "longitude": 18.234825,
+        "latitude": 59.24234406,
+        "longitude": 18.23453209,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 52",
@@ -697,8 +1090,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -1170,8 +1563,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -1212,8 +1605,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -1830,8 +2223,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -1962,8 +2355,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24212,
-        "longitude": 18.23463,
+        "latitude": 59.24210946,
+        "longitude": 18.23463355,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 56",
@@ -2136,8 +2529,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -2307,8 +2700,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -2610,8 +3003,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.242538,
-        "longitude": 18.234825,
+        "latitude": 59.24234406,
+        "longitude": 18.23453209,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 52",
@@ -2784,8 +3177,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.242538,
-        "longitude": 18.234825,
+        "latitude": 59.24234406,
+        "longitude": 18.23453209,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 52",
@@ -3690,8 +4083,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -3864,8 +4257,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -4199,8 +4592,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -4376,8 +4769,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -4418,8 +4811,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -4589,8 +4982,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -4634,8 +5027,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -4721,8 +5114,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24197174,
-        "longitude": 18.23554512,
+        "latitude": 59.24198199,
+        "longitude": 18.23542313,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 66",
@@ -5204,8 +5597,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -6032,7 +6425,7 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.2414757,
+        "latitude": 59.24147569,
         "longitude": 18.2357506,
         "location": {
           "address": {
@@ -6203,8 +6596,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -6671,8 +7064,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -6929,8 +7322,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -7075,51 +7468,6 @@
         },
         "apartmentNumber": {
           "formatted": "Lgh 1502",
-          "__typename": "FormattedValue"
-        },
-        "__typename": "SoldProperty"
-      },
-      {
-        "id": "4003344",
-        "booliId": "4003344",
-        "url": "/bostad/677602",
-        "soldPrice": {
-          "formatted": "1 995 000 kr",
-          "raw": 1995000,
-          "__typename": "FormattedValue"
-        },
-        "soldSqmPrice": {
-          "raw": 25742,
-          "formatted": "25 700 kr/m²",
-          "__typename": "FormattedValue"
-        },
-        "objectType": "Lägenhet",
-        "livingArea": {
-          "formatted": "77,5 m²",
-          "__typename": "FormattedValue"
-        },
-        "rooms": {
-          "formatted": "2 rum",
-          "raw": 2,
-          "__typename": "FormattedValue"
-        },
-        "soldDate": "2020-11-26",
-        "agency": {
-          "id": "34",
-          "name": "Svensk Fastighetsförmedling",
-          "__typename": "Agency"
-        },
-        "latitude": 59.24279531,
-        "longitude": 18.23388276,
-        "location": {
-          "address": {
-            "streetAddress": "Myggdalsvägen 36",
-            "__typename": "Address"
-          },
-          "__typename": "Location"
-        },
-        "apartmentNumber": {
-          "formatted": "Lgh 1001",
           "__typename": "FormattedValue"
         },
         "__typename": "SoldProperty"
@@ -7847,8 +8195,8 @@
           "name": "LF Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -8060,7 +8408,7 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2414757,
+        "latitude": 59.24147569,
         "longitude": 18.2357506,
         "location": {
           "address": {
@@ -8279,8 +8627,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -8453,8 +8801,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -8582,8 +8930,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -9014,8 +9362,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -9359,8 +9707,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -9401,8 +9749,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24197174,
-        "longitude": 18.23554512,
+        "latitude": 59.24198199,
+        "longitude": 18.23542313,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 66",
@@ -9411,51 +9759,6 @@
           "__typename": "Location"
         },
         "apartmentNumber": null,
-        "__typename": "SoldProperty"
-      },
-      {
-        "id": "3260441",
-        "booliId": "3260441",
-        "url": "/bostad/677604",
-        "soldPrice": {
-          "formatted": "2 600 000 kr",
-          "raw": 2600000,
-          "__typename": "FormattedValue"
-        },
-        "soldSqmPrice": {
-          "raw": 29213,
-          "formatted": "29 200 kr/m²",
-          "__typename": "FormattedValue"
-        },
-        "objectType": "Lägenhet",
-        "livingArea": {
-          "formatted": "89 m²",
-          "__typename": "FormattedValue"
-        },
-        "rooms": {
-          "formatted": "4 rum",
-          "raw": 4,
-          "__typename": "FormattedValue"
-        },
-        "soldDate": "2019-05-22",
-        "agency": {
-          "id": "32",
-          "name": "SkandiaMäklarna",
-          "__typename": "Agency"
-        },
-        "latitude": 59.24279531,
-        "longitude": 18.23388276,
-        "location": {
-          "address": {
-            "streetAddress": "Myggdalsvägen 36",
-            "__typename": "Address"
-          },
-          "__typename": "Location"
-        },
-        "apartmentNumber": {
-          "formatted": "Lgh 1101",
-          "__typename": "FormattedValue"
-        },
         "__typename": "SoldProperty"
       },
       {
@@ -9530,8 +9833,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -9575,8 +9878,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -9620,8 +9923,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24212,
-        "longitude": 18.23463,
+        "latitude": 59.24210946,
+        "longitude": 18.23463355,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 56",
@@ -9662,8 +9965,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -9749,8 +10052,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -9884,8 +10187,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.242078,
-        "longitude": 18.235996,
+        "latitude": 59.24200271,
+        "longitude": 18.23583096,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 70",
@@ -10136,8 +10439,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -10223,8 +10526,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24453,
-        "longitude": 18.235457,
+        "latitude": 59.24452083,
+        "longitude": 18.23540269,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 3",
@@ -10349,7 +10652,7 @@
           "name": "Mäklarhuset",
           "__typename": "Agency"
         },
-        "latitude": 59.2414757,
+        "latitude": 59.24147569,
         "longitude": 18.2357506,
         "location": {
           "address": {
@@ -11048,8 +11351,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24317,
-        "longitude": 18.23178,
+        "latitude": 59.24317158,
+        "longitude": 18.23177041,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 6",
@@ -11132,8 +11435,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -11143,51 +11446,6 @@
         },
         "apartmentNumber": {
           "formatted": "Lgh 1501",
-          "__typename": "FormattedValue"
-        },
-        "__typename": "SoldProperty"
-      },
-      {
-        "id": "2361735",
-        "booliId": "2361735",
-        "url": "/bostad/677603",
-        "soldPrice": {
-          "formatted": "2 295 000 kr",
-          "raw": 2295000,
-          "__typename": "FormattedValue"
-        },
-        "soldSqmPrice": {
-          "raw": 28868,
-          "formatted": "28 900 kr/m²",
-          "__typename": "FormattedValue"
-        },
-        "objectType": "Lägenhet",
-        "livingArea": {
-          "formatted": "79,5 m²",
-          "__typename": "FormattedValue"
-        },
-        "rooms": {
-          "formatted": "2 rum",
-          "raw": 2,
-          "__typename": "FormattedValue"
-        },
-        "soldDate": "2018-01-16",
-        "agency": {
-          "id": "16",
-          "name": "HusmanHagberg",
-          "__typename": "Agency"
-        },
-        "latitude": 59.24279531,
-        "longitude": 18.23388276,
-        "location": {
-          "address": {
-            "streetAddress": "Myggdalsvägen 36",
-            "__typename": "Address"
-          },
-          "__typename": "Location"
-        },
-        "apartmentNumber": {
-          "formatted": "Lgh 1002",
           "__typename": "FormattedValue"
         },
         "__typename": "SoldProperty"
@@ -11264,8 +11522,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -11398,48 +11656,6 @@
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 82",
-            "__typename": "Address"
-          },
-          "__typename": "Location"
-        },
-        "apartmentNumber": null,
-        "__typename": "SoldProperty"
-      },
-      {
-        "id": "2285787",
-        "booliId": "2285787",
-        "url": "/annons/2285787",
-        "soldPrice": {
-          "formatted": "2 395 000 kr",
-          "raw": 2395000,
-          "__typename": "FormattedValue"
-        },
-        "soldSqmPrice": {
-          "raw": 27062,
-          "formatted": "27 100 kr/m²",
-          "__typename": "FormattedValue"
-        },
-        "objectType": "Lägenhet",
-        "livingArea": {
-          "formatted": "88,5 m²",
-          "__typename": "FormattedValue"
-        },
-        "rooms": {
-          "formatted": "4 rum",
-          "raw": 4,
-          "__typename": "FormattedValue"
-        },
-        "soldDate": "2017-09-19",
-        "agency": {
-          "id": "16",
-          "name": "HusmanHagberg",
-          "__typename": "Agency"
-        },
-        "latitude": 59.24279531,
-        "longitude": 18.23388276,
-        "location": {
-          "address": {
-            "streetAddress": "Myggdalsvägen 36",
             "__typename": "Address"
           },
           "__typename": "Location"
@@ -11693,8 +11909,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -11832,48 +12048,6 @@
           "formatted": "Lgh 1301",
           "__typename": "FormattedValue"
         },
-        "__typename": "SoldProperty"
-      },
-      {
-        "id": "2303226",
-        "booliId": "2303226",
-        "url": "/annons/2303226",
-        "soldPrice": {
-          "formatted": "2 625 000 kr",
-          "raw": 2625000,
-          "__typename": "FormattedValue"
-        },
-        "soldSqmPrice": {
-          "raw": 29661,
-          "formatted": "29 700 kr/m²",
-          "__typename": "FormattedValue"
-        },
-        "objectType": "Lägenhet",
-        "livingArea": {
-          "formatted": "88,5 m²",
-          "__typename": "FormattedValue"
-        },
-        "rooms": {
-          "formatted": "4 rum",
-          "raw": 4,
-          "__typename": "FormattedValue"
-        },
-        "soldDate": "2017-04-28",
-        "agency": {
-          "id": "12",
-          "name": "Fastighetsbyrån",
-          "__typename": "Agency"
-        },
-        "latitude": 59.24279531,
-        "longitude": 18.23388276,
-        "location": {
-          "address": {
-            "streetAddress": "Myggdalsvägen 36",
-            "__typename": "Address"
-          },
-          "__typename": "Location"
-        },
-        "apartmentNumber": null,
         "__typename": "SoldProperty"
       },
       {
@@ -12389,8 +12563,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -12608,8 +12782,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -12785,8 +12959,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -13130,8 +13304,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
@@ -13172,8 +13346,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -13388,8 +13562,8 @@
           "name": "Svensk Fastighetsförmedling",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -13697,8 +13871,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -13742,8 +13916,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -14009,8 +14183,8 @@
           "name": "Bjurfors",
           "__typename": "Agency"
         },
-        "latitude": 59.242538,
-        "longitude": 18.234825,
+        "latitude": 59.24234406,
+        "longitude": 18.23453209,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 52",
@@ -14093,8 +14267,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -14399,8 +14573,8 @@
           "name": "Bjurfors",
           "__typename": "Agency"
         },
-        "latitude": 59.242538,
-        "longitude": 18.234825,
+        "latitude": 59.24234406,
+        "longitude": 18.23453209,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 52",
@@ -14525,8 +14699,8 @@
           "name": "Fastighetsbyrån",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -14570,8 +14744,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -14822,8 +14996,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -15203,8 +15377,8 @@
           "name": "SkandiaMäklarna",
           "__typename": "Agency"
         },
-        "latitude": 59.24132428,
-        "longitude": 18.2374441,
+        "latitude": 59.24136145,
+        "longitude": 18.23723901,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 100",
@@ -15282,8 +15456,8 @@
         "rooms": null,
         "soldDate": "2014-04-16",
         "agency": null,
-        "latitude": 59.24453,
-        "longitude": 18.235457,
+        "latitude": 59.24452083,
+        "longitude": 18.23540269,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 3",
@@ -15366,8 +15540,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24068974,
-        "longitude": 18.23597097,
+        "latitude": 59.24069774,
+        "longitude": 18.23597038,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 110",
@@ -15408,8 +15582,8 @@
           "name": "Eget Hem",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -15492,8 +15666,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24197174,
-        "longitude": 18.23554512,
+        "latitude": 59.24198199,
+        "longitude": 18.23542313,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 66",
@@ -16008,7 +16182,7 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.2414757,
+        "latitude": 59.24147569,
         "longitude": 18.2357506,
         "location": {
           "address": {
@@ -16050,8 +16224,8 @@
           "name": "HusmanHagberg",
           "__typename": "Agency"
         },
-        "latitude": 59.24162058,
-        "longitude": 18.23608157,
+        "latitude": 59.24161463,
+        "longitude": 18.23597316,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 74",
@@ -16221,8 +16395,8 @@
           "name": "Eget Hem",
           "__typename": "Agency"
         },
-        "latitude": 59.2416595,
-        "longitude": 18.2363827,
+        "latitude": 59.24165524,
+        "longitude": 18.23640037,
         "location": {
           "address": {
             "streetAddress": "Myggdalsvägen 86",
