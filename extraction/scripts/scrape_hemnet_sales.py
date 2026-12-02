@@ -147,8 +147,15 @@ class PlaywrightSession:
         resp = self._page.goto(url, wait_until="domcontentloaded", timeout=45000)
         if resp is None:
             raise RuntimeError(f"Playwright returned no response for {url}")
-        # __NEXT_DATA__ is a <script> tag (not "visible"); wait for it attached.
-        self._page.wait_for_selector('script#__NEXT_DATA__', state="attached", timeout=30000)
+        # Wait until the real Next.js page (not a Cloudflare challenge) has
+        # loaded: either the legacy __NEXT_DATA__ tag or App Router RSC chunk
+        # <script>s. Check the script tags, not the self.__next_f array —
+        # Next.js empties that array (length = 0) once it has hydrated.
+        self._page.wait_for_function(
+            "() => !!document.getElementById('__NEXT_DATA__')"
+            " || [...document.scripts].some(s => s.textContent.includes('self.__next_f.push'))",
+            timeout=30000,
+        )
         return self._page.content()
 
     def close(self):
@@ -158,15 +165,42 @@ class PlaywrightSession:
             self._stealth_ctx.__exit__(None, None, None)
 
 
-def extract_next_data(html: str) -> dict:
+RSC_CHUNK_RE = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
+RSC_JSON_LINE_RE = re.compile(r'^[0-9a-zA-Z]+:([\[{].*)$')
+
+
+def extract_next_data(html: str):
+    """Return the page's data as a JSON tree for collect_sale_cards to walk.
+
+    Hemnet moved to the Next.js App Router in late Oct 2026: the old
+    __NEXT_DATA__ blob is gone and the same SaleCard objects now arrive in
+    RSC flight chunks (`self.__next_f.push([1, "..."])`). The chunks are
+    concatenated into the flight stream, whose lines look like `<id>:<payload>`;
+    every payload that is a JSON array/object is parsed. The legacy
+    __NEXT_DATA__ path is kept in case Hemnet serves it again.
+    """
     m = re.search(
         r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',
         html,
         re.DOTALL,
     )
-    if not m:
-        raise ValueError("__NEXT_DATA__ script tag not found in page HTML")
-    return json.loads(m.group(1))
+    if m:
+        return json.loads(m.group(1))
+
+    chunks = RSC_CHUNK_RE.findall(html)
+    if not chunks:
+        raise ValueError("Neither __NEXT_DATA__ nor RSC flight chunks found in page HTML")
+    flight = "".join(json.loads(c) for c in chunks)
+    tree = []
+    for line in flight.split("\n"):
+        lm = RSC_JSON_LINE_RE.match(line)
+        if not lm:
+            continue
+        try:
+            tree.append(json.loads(lm.group(1)))
+        except json.JSONDecodeError:
+            continue
+    return tree
 
 
 def collect_sale_cards(obj, cards: list):

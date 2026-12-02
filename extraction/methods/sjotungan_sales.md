@@ -22,16 +22,23 @@ Pagination is incremental, page=1 upward, until a fetched page yields
 zero new SaleCard objects. As of April 2026: ~8 pages × 50 listings =
 351 raw cards, deduplicated and filtered to 334 rows.
 
-## Why __NEXT_DATA__ and not rendered HTML
+## Why embedded page data and not rendered HTML
 
 Hemnet is a Next.js app. The full structured listing payload is
-embedded in each HTML page as JSON inside:
+embedded in each HTML page as JSON. Until October 2026 (Pages Router)
+it sat in one blob:
 
 ```html
 <script id="__NEXT_DATA__" type="application/json">{...}</script>
 ```
 
-The script extracts that JSON and walks it recursively for objects with
+In late October 2026 Hemnet moved to the App Router: `__NEXT_DATA__` is
+gone and the same `SaleCard` objects now stream in RSC flight chunks,
+inline `<script>self.__next_f.push([1,"..."])</script>` tags. The
+script concatenates those chunk strings into the flight stream, whose
+lines look like `<id>:<payload>`, and parses every payload that is a
+JSON array/object. It falls back to `__NEXT_DATA__` if a page still
+carries it. Either way, the result is walked recursively for objects with
 `__typename == "SaleCard"`. Each `SaleCard` carries the fields the page
 renders (price, area, rooms, broker, etc.) plus a stable `listingId`
 used for dedup. Parsing the JSON directly is far more robust than
