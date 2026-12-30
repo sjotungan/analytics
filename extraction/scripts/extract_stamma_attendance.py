@@ -224,6 +224,11 @@ def find_attendance_in_text(text: str) -> Optional[Tuple[int, int, str, bool]]:
         re.compile(
             r"antal\s*:?\s*(\d+)\s+medlemmar\s+med\s+rostratt\s*,?\s*varav\s+(\d+)\s+medlem(?:mar)?\s+med\s+fullmakt(?:er)?"
         ),
+        # 2026: "Av det totala antalet röstberättigade om 372, var 292 fysiskt närvarande
+        # och 80 representerade genom fullmakt." -> members present = 292, proxies = 80.
+        re.compile(
+            r"var\s+(\d+)\s+fysiskt\s+narvarande\s+och\s+(\d+)\s+representerade\s+genom\s+fullmakt(?:er)?"
+        ),
         re.compile(r"(\d+)\s+medlemmar\s+samt\s+(\d+)\s+fullmakt(?:er)?"),
     ]
 

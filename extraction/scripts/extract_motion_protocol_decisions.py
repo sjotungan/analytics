@@ -558,6 +558,8 @@ def detect_decision(normalized_block: str) -> Tuple[str, str]:
         (r"(?:anse\s+motionen\s+besvarad|motionen\s+ar\s+besvarad)", "Besvarad"),
         (r"(?:att\s+)?besvar(?:a|ade|as)\s+motionen", "Besvarad"),
         (r"styrelsen\s+besvarade\s+motionen", "Besvarad"),
+        (r"forklara\s+motionen\s+besvarad", "Besvarad"),
+        (r"forklara\s+motionen\s+bifallen", "Bifalls"),
         (r"fr[aå]g(?:an|orna)\s+besvarad(?:e|es)", "Besvarad"),
         (r"(?:att\s+)?bifall(?:a|e[rs]?|s)\s+motionen", "Bifalls"),
         (r"(?:att\s+)?bifall\s+till\s+motionen", "Bifalls"),
@@ -591,6 +593,9 @@ def detect_decision(normalized_block: str) -> Tuple[str, str]:
 
 def detect_follow(normalized_block: str) -> str:
     if re.search(r"enligt\s+styrelsens\s+(?:forslag|svar)(?:\s+till\s+beslut)?", normalized_block):
+        return "yes"
+    # 2026+: "Stämman beslutade att i enlighet med styrelsens förslag ..."
+    if re.search(r"i\s+enlighet\s+med\s+styrelsens\s+forslag", normalized_block):
         return "yes"
     if re.search(r"(?:mot|i\s+strid\s+med)\s+styrelsens\s+forslag", normalized_block):
         return "no"
@@ -710,6 +715,12 @@ def _find_motion_anchor(
     indices = _find_phrase_indices(words, ["motion", str(motion_number)], max_skip=2)
     if indices:
         return indices[0]
+    # Text layers sometimes split two-digit numbers: "motion 1 1" for motion 11.
+    if motion_number >= 10:
+        digits = list(str(motion_number))
+        indices = _find_phrase_indices(words, ["motion", *digits], max_skip=0)
+        if indices:
+            return indices[0]
     return None
 
 
@@ -847,9 +858,31 @@ def parse_motion_sections(lines: List[str]) -> List[Tuple[int, int, int]]:
         except ValueError:
             return None
 
+    # 2026+ agenda sub-item headers: "25.A Beslut med anledning av motion 1 1 ”...”"
+    # (the text layer may split two-digit numbers into "1 1").
+    agenda_header_pattern = re.compile(
+        r"^\s*\d{1,2}\s*\.+\s*[a-z]\.?\s+beslut\s+med\s+anledning\s+av\s+motion(?:en)?(?:\s+(\d(?: ?\d)?)(?=\D|$))?",
+        flags=re.IGNORECASE,
+    )
+    # Layout extraction can push the number onto a following line ("5 Aktuell prognos ...").
+    leading_number_pattern = re.compile(r"^\s*(\d(?: ?\d)?)\s+\D")
+
     header_blocks: List[Tuple[int, List[int]]] = []
 
     for idx, line in enumerate(lines):
+        agenda_match = agenda_header_pattern.search(line)
+        if agenda_match:
+            number_text = agenda_match.group(1)
+            if not number_text:
+                for follow_line in lines[idx + 1 : idx + 4]:
+                    lead = leading_number_pattern.match(follow_line)
+                    if lead:
+                        number_text = lead.group(1)
+                        break
+            if number_text:
+                header_blocks.append((idx, [int(number_text.replace(" ", ""))]))
+            continue
+
         match = header_pattern.search(line)
         if not match:
             continue
@@ -933,6 +966,9 @@ def extract_protocol_decisions(pdf_path: Path) -> Dict[int, ProtocolDecision]:
     decisions: Dict[int, ProtocolDecision] = {}
     bbox_cache: Dict[int, List[Tuple[float, float, float, float, str, str]]] = {}
     ocr_bbox_cache: Dict[int, List[Tuple[float, float, float, float, str, str]]] = {}
+    # Last motion section seen on the previous page: its decision may spill over to the
+    # top of the next page (lines before that page's first motion header).
+    prev_page_last_motion: Optional[int] = None
 
     for page in range(1, page_count + 1):
         page_text = extract_page_text(pdf_path, page)
@@ -943,12 +979,24 @@ def extract_protocol_decisions(pdf_path: Path) -> Dict[int, ProtocolDecision]:
             if ocr_text and normalize_text(ocr_text) != normalize_text(page_text):
                 page_sources.append(ocr_text)
 
-        for source_text in page_sources:
+        carry_motion = prev_page_last_motion
+        prev_page_last_motion = None
+
+        for source_index, source_text in enumerate(page_sources):
             lines = [line.strip() for line in source_text.splitlines() if line.strip()]
             if not lines:
                 continue
 
             sections = parse_motion_sections(lines)
+            if source_index == 0 and sections:
+                prev_page_last_motion = sections[-1][0]
+
+            if carry_motion is not None:
+                lead_end = sections[0][1] if sections else len(lines)
+                # Only a continuation that actually records a stämma decision.
+                if lead_end > 0 and "stamman beslut" in normalize_text(" ".join(lines[:lead_end])):
+                    sections = [(carry_motion, 0, lead_end)] + sections
+
             if not sections:
                 continue
 
