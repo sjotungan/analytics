@@ -1,25 +1,25 @@
 annual_reports:
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2026/stamma2026.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma2026.pdf"
     finance_period: 2025
     local_path: "data/annual_reports/stamma2026.pdf"
     text_local_path: "data/annual_reports/stamma2026_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2025/stamma2025.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma2025.pdf"
     finance_period: 2024
     local_path: "data/annual_reports/stamma2025.pdf"
     text_local_path: "data/annual_reports/stamma2025_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2024/stamma-2024.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma-2024.pdf"
     finance_period: 2023
     local_path: "data/annual_reports/stamma-2024.pdf"
     text_local_path: "data/annual_reports/stamma-2024_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2023/stamma-2023.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma-2023.pdf"
     finance_period: 2022
     local_path: "data/annual_reports/stamma-2023.pdf"
     text_local_path: "data/annual_reports/stamma-2023_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2022/stamma_kallelse_2022.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma_kallelse_2022.pdf"
     finance_period: 2021
     local_path: "data/annual_reports/stamma_kallelse_2022.pdf"
     text_local_path: "data/annual_reports/stamma_kallelse_2022_OCR_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2021/stamma_kallelse-2021.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma_kallelse-2021.pdf"
     finance_period: 2020
     local_path: "data/annual_reports/stamma_kallelse-2021.pdf"
     text_local_path: "data/annual_reports/stamma_kallelse-2021_OCR_text.pdf"
@@ -27,11 +27,11 @@ annual_reports:
     finance_period: 2019
     local_path: "data/annual_reports/BRF_Sjotungan_arsredovisning_2019.pdf"
     text_local_path: "data/annual_reports/BRF_Sjotungan_arsredovisning_2019_OCR_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2019/kallelse%20stamma%202019.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/kallelse-stamma-2019.pdf"
     finance_period: 2018
     local_path: "data/annual_reports/kallelse_stamma_2019.pdf"
     text_local_path: "data/annual_reports/Kallelse_Stamma_2019_Sjotungan_OCR_text.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2018/kallelse%20stamma2018.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/kallelse-stamma2018.pdf"
     finance_period: 2017
     local_path: "data/annual_reports/kallelse_stamma2018.pdf"
     text_local_path: "data/annual_reports/HSB_Brf_Sjotungan_Arsredovisning_2017_OCR_text.pdf"
@@ -93,34 +93,37 @@ annual_reports:
     text_local_path: "data/annual_reports/arsredovisning_03_B_OCR_text.pdf"
 
 stamma_protocols:
-  - url: ""
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll2026.pdf"
+    meeting_year: 2026
+    local_path: "data/stamma_protocols/protokoll2026.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/extra-foreningsstamma-5-maj-2025.pdf"
     meeting_year: 2025
     local_path: "data/stamma_protocols/ExtraForeningsstamma5maj2025.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2025/stamma2025-protokoll.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/stamma2025-protokoll.pdf"
     meeting_year: 2025
     local_path: "data/stamma_protocols/stamma2025-protokoll.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2024/protokoll2024.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll2024.pdf"
     meeting_year: 2024
     local_path: "data/stamma_protocols/protokoll2024.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2023/Protokoll2023.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll2023.pdf"
     meeting_year: 2023
     local_path: "data/stamma_protocols/Protokoll2023.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2022/Protokoll2022.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll2022.pdf"
     meeting_year: 2022
     local_path: "data/stamma_protocols/Protokoll2022.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2021/Protokoll2021.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll2021.pdf"
     meeting_year: 2021
     local_path: "data/stamma_protocols/Protokoll2021.pdf"
   - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2020/Protokoll_stamma_2020.pdf"
     meeting_year: 2020
     local_path: "data/stamma_protocols/Protokoll_stamma_2020.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2019/arsstamma2019.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/arsstamma2019.pdf"
     meeting_year: 2019
     local_path: "data/stamma_protocols/arsstamma2019.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2018/extraforeringsstamma20180705.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/extraforeringsstamma20180705.pdf"
     meeting_year: 2018
     local_path: "data/stamma_protocols/extraforeringsstamma20180705.pdf"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2018/Protokoll-2018.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/protokoll-2018.pdf"
     meeting_year: 2018
     local_path: "data/stamma_protocols/Protokoll-2018.pdf"
   - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2017/protokollarsstamma%202017.pdf"
@@ -161,12 +164,12 @@ stamma_protocols:
     local_path: "data/stamma_protocols/e-xtrastamma27nov2007.pdf"
 
 stambyte:
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2025/Kallelse-Extra-Stamma.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/kallelse-extra-stamma.pdf"
     local_path: "data/stambyte/Kallelse-Extra-Stamma-2025.pdf"
     title: "Kallelse till extra föreningsstämma 5 maj 2025 (stambyte-beslut)"
     document_date: "2025-04-16"
     source_type: "Extra stämma"
-  - url: "https://www.sjotungan.se/public_html/new2016/images/information/arsmotes_handlingar/2025/ExtraForeningsstamma5maj2025.pdf"
+  - url: "https://www.hsb.se/contentassets/7b2490d2d35d483b8cbc03a5d4acf7ef/extra-foreningsstamma-5-maj-2025.pdf"
     local_path: "data/stamma_protocols/ExtraForeningsstamma5maj2025.pdf"
     title: "Protokoll extra föreningsstämma 5 maj 2025 (stambyte-beslut)"
     document_date: "2025-05-05"
